@@ -1,0 +1,10 @@
+{
+  "note": "Kết hợp cấu hình thu3 với augmentation nâng cao: mosaic=0.5 và dán thêm vật thể mô phỏng (paste_person=2, paste_car=1, style=hist) lên bản sao offline để tăng đa dạng person và giảm domain gap.",
+  "real": 2,
+  "synth": {"count": 100, "night": 0, "min_person": 1},
+  "augment": {"fliplr": 0.5, "hsv_v": 0.3, "scale": 0.3, "mosaic": 0.5},
+  "offline": {"copies": 1, "apply_to": "real", "paste_person": 2, "paste_car": 1},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

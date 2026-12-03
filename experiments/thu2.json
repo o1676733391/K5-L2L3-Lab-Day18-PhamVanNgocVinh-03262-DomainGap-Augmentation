@@ -1,0 +1,10 @@
+{
+  "note": "Giảm lượng synthetic xuống 100 ảnh ban ngày có ít nhất 1 người (night=0, min_person=1) và lặp ảnh thật 2 lần để khớp miền ảnh thật ban ngày và tăng AP50 lớp person.",
+  "real": 2,
+  "synth": {"count": 100, "night": 0, "min_person": 1},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
