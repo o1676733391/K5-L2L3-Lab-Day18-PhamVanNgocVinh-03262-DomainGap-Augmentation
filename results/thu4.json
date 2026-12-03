@@ -1,0 +1,91 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Kết hợp cấu hình thu3 với augmentation nâng cao: mosaic=0.5 và dán thêm vật thể mô phỏng (paste_person=2, paste_car=1, style=hist) lên bản sao offline để tăng đa dạng person và giảm domain gap.",
+    "real": 2,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "min_person": 1
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_v": 0.3,
+      "scale": 0.3,
+      "mosaic": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "real",
+      "paste_person": 2,
+      "paste_car": 1
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 60,
+    "synth": 100,
+    "augmented": 30
+  },
+  "device": "cpu",
+  "train_seconds": 134,
+  "labels": "a88599a8d491",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 22,
+        "tp": 13,
+        "fp": 4,
+        "ap50": 64.1,
+        "recall": 59.1,
+        "precision": 76.5
+      },
+      "car": {
+        "support": 93,
+        "tp": 62,
+        "fp": 14,
+        "ap50": 73.4,
+        "recall": 66.7,
+        "precision": 81.6
+      },
+      "all": {
+        "support": 115,
+        "tp": 75,
+        "fp": 18,
+        "ap50": 68.8,
+        "recall": 65.2,
+        "precision": 80.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 2,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 92.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

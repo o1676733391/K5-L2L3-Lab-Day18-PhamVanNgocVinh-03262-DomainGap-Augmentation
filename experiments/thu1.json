@@ -1,7 +1,9 @@
 {
-  "note": "Trộn 30 ảnh thật với 200 ảnh synthetic ngẫu nhiên để kiểm tra xem thêm dữ liệu mô phỏng có cải thiện AP50 trên ảnh thật so với real_only không.",
+  "note": "Thêm 200 ảnh mô phỏng để xem AP50 trên ảnh thật có tăng không.",
   "real": 1,
-  "synth": {"count": 200},
+  "synth": {
+    "count": 200
+  },
   "augment": {},
   "offline": {},
   "iterations": 400,
